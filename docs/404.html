@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page Not Found</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        main {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 70vh;
+            text-align: center;
+        }
+
+            main h1 {
+                font-size: 6rem;
+                margin: 0.5rem 0;
+                color: #bf94ff;
+            }
+
+            main p {
+                font-size: 1.5rem;
+                margin-bottom: 1.5rem;
+            }
+
+            main a {
+                font-size: 1.2rem;
+                color: #efeff1;
+                background-color: #3a3a3f;
+                padding: 0.6rem 1.2rem;
+                border-radius: 6px;
+                text-decoration: none;
+                transition: background-color 0.2s;
+            }
+
+                main a:hover {
+                    background-color: #bf94ff;
+                    color: #0e0e10;
+                }
+    </style>
+</head>
+<body>
+
+    <div data-include="header.html"></div>
+
+    <main>
+        <h1>404</h1>
+        <p>Oops! The page you’re looking for doesn’t exist.</p>
+        <a href="index.html">Go back home</a>
+    </main>
+
+    <div data-include="footer.html"></div>
+    <script src="load.js"></script>
+
+</body>
+</html>

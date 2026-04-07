@@ -1,5 +1,21 @@
-/_site
-.sass-cache
-.jekyll-cache
-.jekyll-metadata
-vendor
+# Visual Studio temporary files
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.cache
+*.log
+
+# Build outputs (not needed for static HTML)
+bin/
+obj/
+
+# Node/npm (if you ever add tooling)
+node_modules/
+dist/
+
+# MacOS files (optional)
+.DS_Store
+
+# Windows files (optional)
+Thumbs.db
